@@ -2,13 +2,13 @@
 Aplikasi berbasis terminal untuk mengelola pelanggan, layanan, dan pesanan laundry dengan konsep PBO.
 
 ## Identitas Kelompok
-Nama kelompok: [HEMMM]
+Nama kelompok: HEMMM
 
 | Nama | NPM | GitHub | Pembagian Tugas |
 |---|---|---|---|
-| [Dini Khoiriyah] | [25312021] | [Dinikhoiriyah14-bit] | Class dan model, integrasi |
-| [Azzahra Nur Isnaini] | [25312013] | [azzahranurisnaini4-bot] | Service, penyimpanan data, pengujian |
-| [Aura Syafiya Thifaal] | [25312012] | [aurasyafiya] | Antarmuka, laporan, video |
+| Dini Khoiriyah | 25312021 | Dinikhoiriyah14-bit | Class dan model, integrasi |
+| Azzahra Nur Isnaini | 25312013 | azzahranurisnaini4-bot | Service, penyimpanan data, pengujian |
+| Aura Syafiya Thifaal | 25312012 | aurasyafiya | Antarmuka, laporan, video |
 
 ## Fitur
 - Tambah, lihat, ubah, hapus pelanggan, layanan, dan pesanan
