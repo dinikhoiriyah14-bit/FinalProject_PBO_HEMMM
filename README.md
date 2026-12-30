@@ -44,4 +44,4 @@ python main.py
 - Video demo: [tempel tautan GitHub Releases]
 
 ## Penggunaan AI
-Claude membantu melengkapi dan memperbaiki kode, membuat data contoh, dan menyusun draf README. [Tambahkan alat lain dan hasil pemeriksaan tim]
+Claude membantu melengkapi dan memperbaiki kode dan menyusun draf README. 
