@@ -1,0 +1,126 @@
+{
+  "pelanggan": [
+    {
+      "id": 1,
+      "nama": "Budi",
+      "telepon": "080000000001",
+      "member": true
+    },
+    {
+      "id": 2,
+      "nama": "Dini",
+      "telepon": "080000000002",
+      "member": false
+    },
+    {
+      "id": 3,
+      "nama": "Sari",
+      "telepon": "080000000003",
+      "member": false
+    },
+    {
+      "id": 4,
+      "nama": "Andi",
+      "telepon": "080000000004",
+      "member": true
+    },
+    {
+      "id": 5,
+      "nama": "Rina",
+      "telepon": "080000000005",
+      "member": false
+    },
+    {
+      "id": 6,
+      "nama": "Doni",
+      "telepon": "080000000006",
+      "member": true
+    },
+    {
+      "id": 7,
+      "nama": "Maya",
+      "telepon": "080000000007",
+      "member": false
+    },
+    {
+      "id": 8,
+      "nama": "Eko",
+      "telepon": "080000000008",
+      "member": false
+    },
+    {
+      "id": 9,
+      "nama": "Lina",
+      "telepon": "080000000009",
+      "member": true
+    },
+    {
+      "id": 10,
+      "nama": "Fajar",
+      "telepon": "080000000010",
+      "member": false
+    }
+  ],
+  "layanan": [
+    {
+      "id": 1,
+      "jenis": "kiloan",
+      "nama": "Cuci Setrika",
+      "harga": 7000
+    },
+    {
+      "id": 2,
+      "jenis": "satuan",
+      "nama": "Bed Cover",
+      "harga": 25000
+    },
+    {
+      "id": 3,
+      "jenis": "express",
+      "nama": "Express 1 Hari",
+      "harga": 12000
+    }
+  ],
+  "pesanan": [
+    {
+      "id": 1,
+      "id_pelanggan": 1,
+      "id_layanan": 1,
+      "jumlah": 3.0,
+      "tanggal": "2026-12-30",
+      "status": "Diterima",
+      "total": 18900,
+      "estimasi": "2027-01-02"
+    },
+    {
+      "id": 2,
+      "id_pelanggan": 2,
+      "id_layanan": 2,
+      "jumlah": 2.0,
+      "tanggal": "2026-12-29",
+      "status": "Dicuci",
+      "total": 50000,
+      "estimasi": "2026-12-31"
+    },
+    {
+      "id": 3,
+      "id_pelanggan": 3,
+      "id_layanan": 3,
+      "jumlah": 2.0,
+      "tanggal": "2026-12-28",
+      "status": "Diambil",
+      "total": 29000,
+      "estimasi": "2026-12-29"
+    },
+    {
+      "id": 4,
+      "id_pelanggan": 9,
+      "id_layanan": 3,
+      "jumlah": 2.0,
+      "tanggal": "2026-12-30",
+      "status": "Diterima",
+      "total": 26100.0,
+      "estimasi": "2026-12-31"
+    }
+  ]
+}
