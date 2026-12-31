@@ -65,7 +65,7 @@ class Menu:
         self.tampil_pesanan()
         if aksi == "2":
             self.tampil_pelanggan()
-            id_pelanggan = input("ID pelanggan: ")
+            id_pelanggan = input("ID pelanggan (nomor urut): ")
             self.tampil_layanan()
             p = self.s.tambah_pesanan(id_pelanggan, input("ID layanan: "), input("Berat/jumlah: "))
             print(f"Pesanan {p.id} dibuat, total Rp{p.total:,.0f}")
